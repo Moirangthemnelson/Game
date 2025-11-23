@@ -1,0 +1,174 @@
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0d0f19;
+  color: #f2f2f2;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  padding: 20px;
+  max-width: 720px;
+  width: 100%;
+}
+
+.game-card {
+  background: #1a1d2e;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0px 15px 35px rgba(0,0,0,0.4);
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.game-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #4bc3ff;
+  text-shadow: 0 0 10px rgba(75,195,255, 0.7);
+}
+
+.game-subtitle {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+/* ========== MAIN LAYOUT ========== */
+.game-main {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+}
+
+/* ========== STATUS ========== */
+.game-status {
+  padding: 12px;
+  border-radius: 8px;
+  background: #25304b;
+  text-align: center;
+  font-weight: 600;
+}
+
+.game-status-winner {
+  background: #1f262b;
+  color: #00ffcc;
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+.game-status-draw {
+  background: #3c4154;
+  color: #c5d3ff;
+}
+
+/* ========== BUTTONS ========== */
+.game-reset {
+  background: #4bc3ff;
+  border: none;
+  color: #0d0f19;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 700;
+}
+
+.game-reset:hover {
+  background: #70d4ff;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(112,212,255, 0.8);
+}
+
+.game-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.badge {
+  background: #2e3650;
+  padding: 6px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #bdbdbd;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .game-main {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.board {
+  background: #10131d;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: inset 0px 0px 20px rgba(0,255,204,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.board-row {
+  display: flex;
+  gap: 8px;
+}
+
+.square {
+  width: 85px;
+  height: 85px;
+  background: #1e2437;
+  border: 2px solid #35405b;
+  border-radius: 10px;
+  font-size: 2.3rem;
+  color: #eaf2ff;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.18s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover */
+.square:hover {
+  background: #2a324d;
+  border-color: #4bc3ff;
+  box-shadow: 0 0 10px rgba(75,195,255,0.5);
+  transform: scale(1.06);
+}
+
+/* Winning squares glow */
+.square--winning {
+  background: #003c38 !important;
+  border-color: #00ffcc !important;
+  box-shadow: 0 0 16px #00ffd5 !important;
+  color: #00ffd5 !important;
+  transform: scale(1.08);
+}
+
+@media (max-width: 480px) {
+  .square {
+    width: 70px;
+    height: 70px;
+    font-size: 2rem;
+  }
+}
